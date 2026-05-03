@@ -1,0 +1,20 @@
+package com.br.responsi;
+
+public class Response {
+
+    private String mensagem;
+    private Object dados;
+
+    public Response(String mensagem, Object dados) {
+        this.mensagem = mensagem;
+        this.dados = dados;
+    }
+
+    public String getMensagem() {
+        return mensagem;
+    }
+
+    public Object getDados() {
+        return dados;
+    }
+}
